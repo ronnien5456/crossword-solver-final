@@ -1,0 +1,6 @@
+tensorflow
+tensorflow-cpu
+transformers
+datasets
+torch
+faiss-cpu
